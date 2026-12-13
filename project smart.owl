@@ -1,0 +1,336 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/sama/ontologies/2026/11/untitled-ontology-7"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/sama/ontologies/2026/11/untitled-ontology-7">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Algorithms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Course"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DataStructures"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Database"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EligibleForAlgorithms"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EligibleForDataStructures"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EligibleForDatabase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EligibleForProgramming2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Programming1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Programming2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Student"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCompleted"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#courseCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#creditHours"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#studentID"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Algorithms_Course"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DataStructures_Course"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Database_Course"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Programming1_Course"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Programming2_Course"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Student_Hana"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Student_Malak"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Student_Sama"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#EligibleForAlgorithms"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Student"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasCompleted"/>
+                <Class IRI="#DataStructures"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#EligibleForDataStructures"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Student"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasCompleted"/>
+                <Class IRI="#Programming2"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#EligibleForDatabase"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Student"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasCompleted"/>
+                <Class IRI="#Programming1"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#EligibleForProgramming2"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Student"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasCompleted"/>
+                <Class IRI="#Programming1"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#Algorithms"/>
+        <Class IRI="#Course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DataStructures"/>
+        <Class IRI="#Course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Database"/>
+        <Class IRI="#Course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EligibleForAlgorithms"/>
+        <Class IRI="#Student"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EligibleForDataStructures"/>
+        <Class IRI="#Student"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EligibleForDatabase"/>
+        <Class IRI="#Student"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EligibleForProgramming2"/>
+        <Class IRI="#Student"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Programming1"/>
+        <Class IRI="#Course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Programming2"/>
+        <Class IRI="#Course"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Course"/>
+        <Class IRI="#Student"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Algorithms"/>
+        <NamedIndividual IRI="#Algorithms_Course"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DataStructures"/>
+        <NamedIndividual IRI="#DataStructures_Course"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Database"/>
+        <NamedIndividual IRI="#Database_Course"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Programming1"/>
+        <NamedIndividual IRI="#Programming1_Course"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Programming2"/>
+        <NamedIndividual IRI="#Programming2_Course"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Student"/>
+        <NamedIndividual IRI="#Student_Hana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Student"/>
+        <NamedIndividual IRI="#Student_Malak"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Student"/>
+        <NamedIndividual IRI="#Student_Sama"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <NamedIndividual IRI="#Student_Hana"/>
+        <NamedIndividual IRI="#Programming1_Course"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <NamedIndividual IRI="#Student_Malak"/>
+        <NamedIndividual IRI="#Database_Course"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <NamedIndividual IRI="#Student_Sama"/>
+        <NamedIndividual IRI="#Programming1_Course"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <NamedIndividual IRI="#Student_Sama"/>
+        <NamedIndividual IRI="#Programming2_Course"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#courseCode"/>
+        <NamedIndividual IRI="#Algorithms_Course"/>
+        <Literal datatypeIRI="&xsd;string">CS301</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#creditHours"/>
+        <NamedIndividual IRI="#Algorithms_Course"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#courseCode"/>
+        <NamedIndividual IRI="#DataStructures_Course"/>
+        <Literal datatypeIRI="&xsd;string">CS201</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#creditHours"/>
+        <NamedIndividual IRI="#DataStructures_Course"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#courseCode"/>
+        <NamedIndividual IRI="#Database_Course"/>
+        <Literal datatypeIRI="&xsd;string">CS210</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#creditHours"/>
+        <NamedIndividual IRI="#Database_Course"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#courseCode"/>
+        <NamedIndividual IRI="#Programming1_Course"/>
+        <Literal datatypeIRI="&xsd;string">CS101</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#creditHours"/>
+        <NamedIndividual IRI="#Programming1_Course"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#courseCode"/>
+        <NamedIndividual IRI="#Programming2_Course"/>
+        <Literal datatypeIRI="&xsd;string">CS102</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#creditHours"/>
+        <NamedIndividual IRI="#Programming2_Course"/>
+        <Literal datatypeIRI="&xsd;integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentID"/>
+        <NamedIndividual IRI="#Student_Hana"/>
+        <Literal datatypeIRI="&xsd;string">166</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentID"/>
+        <NamedIndividual IRI="#Student_Malak"/>
+        <Literal datatypeIRI="&xsd;string">212</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentID"/>
+        <NamedIndividual IRI="#Student_Sama"/>
+        <Literal datatypeIRI="&xsd;string">191</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <Class IRI="#Student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasCompleted"/>
+        <Class IRI="#Course"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#courseCode"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#creditHours"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#studentID"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#courseCode"/>
+        <Class IRI="#Course"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#creditHours"/>
+        <Class IRI="#Course"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#studentID"/>
+        <Class IRI="#Student"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#courseCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#creditHours"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#studentID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
